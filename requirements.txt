@@ -3,3 +3,4 @@ matplotlib
 sqlalchemy
 pyodbc
 jupyter
+numpy
